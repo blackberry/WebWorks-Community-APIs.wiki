@@ -1,5 +1,6 @@
 Phone:
-- Write down your device password. **(Q: How do you enable caching of password so cordova run doesn't ask for it constantly?)**
+- Write down your device password. When you call “cordova run” you can append "-- --devicepass password" the following to send your device password with the run command (note that the two sets of double dashes is intentional).
+
 - Make sure you are connected through blackberry link (leave blackberry link application window open). If it isn't connecting, keep usb cable connected to computer while disconnecting and reconnecting other side of cable from phone.
 - Ensure phone has development mode enabled. It will be disabled every time if phone is turned off.
 

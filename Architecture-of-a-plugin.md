@@ -22,28 +22,35 @@ Below, you'll see the layers wrt the drawing Tim made on the whiteboard during t
 
 <img width="940" alt="screen shot 2015-10-06 at 4 42 33 pm" src="https://cloud.githubusercontent.com/assets/5397150/10321915/49f5476e-6c49-11e5-994f-f1c1bc4ef284.png">
 
-App "main" html: sample/www/index.html 
--> debug1/www/index.html 
--> debug1/platforms/blackberry10/www/index.html
+App "main" html: 
+* sample/www/index.html 
+* debug1/www/index.html 
+* debug1/platforms/blackberry10/www/index.html
 
-App "main" js: sample/www/js/index.js 
--> debug1/www/js/index.js
--> debug1/platforms/blackberry10/www/js/index.js
+App "main" js: 
+* sample/www/js/index.js 
+* debug1/www/js/index.js
+* debug1/platforms/blackberry10/www/js/index.js
 
-App: plugin/www/client.js 
--> debug1/plugins/com.blackberry.community.nowplaying/www/client.js
--> debug1/platforms/blackberry10/www/plugins/com.blackberry.community.nowplaying/www/client.js
+App: 
+* plugin/www/client.js 
+* debug1/plugins/com.blackberry.community.nowplaying/www/client.js
+* debug1/platforms/blackberry10/www/plugins/com.blackberry.community.nowplaying/www/client.js
 
-Cordova: debug1/platforms/blackberry10/platform_www/cordova.js
+Cordova: 
+* debug1/platforms/blackberry10/platform_www/cordova.js
 
-Controller: plugin/src/blackberry10/index.js 
--> debug1/plugins/com.blackberry.community.nowplaying/src/blackberry10/index.js
--> debug1/platforms/blackberry10/native/device/chrome/plugin/com.blackberry.community.nowplaying/index.js
+Controller: 
+* plugin/src/blackberry10/index.js 
+* debug1/plugins/com.blackberry.community.nowplaying/src/blackberry10/index.js
+* debug1/platforms/blackberry10/native/device/chrome/plugin/com.blackberry.community.nowplaying/index.js
 
-TemplateJS: plugin/src/blackberry10/native/src/NowPlaying_js.cpp 
--> debug1/plugins/com.blackberry.community.nowplaying/src/blackberry10/native/src/NowPlaying_js.cpp
--> debug1/platforms/blackberry10/native/device/plugins/jnext/libNowPlaying.so
+TemplateJS: 
+* plugin/src/blackberry10/native/src/NowPlaying_js.cpp 
+* debug1/plugins/com.blackberry.community.nowplaying/src/blackberry10/native/src/NowPlaying_js.cpp
+* debug1/platforms/blackberry10/native/device/plugins/jnext/libNowPlaying.so
 
-TemplateNDK: plugin/src/blackberry10/native/src/NowPlaying_ndk.cpp 
--> debug1/plugins/com.blackberry.community.nowplaying/src/blackberry10/native/src/NowPlaying_ndk.cpp
--> debug1/platforms/blackberry10/native/device/plugins/jnext/libNowPlaying.so
+TemplateNDK: 
+* plugin/src/blackberry10/native/src/NowPlaying_ndk.cpp 
+* debug1/plugins/com.blackberry.community.nowplaying/src/blackberry10/native/src/NowPlaying_ndk.cpp
+* debug1/platforms/blackberry10/native/device/plugins/jnext/libNowPlaying.so

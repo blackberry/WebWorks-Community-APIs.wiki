@@ -2,6 +2,7 @@ Here's some information on the file structure with respect to the architecture o
 The example plugin used here is BB10-Cordova/NowPlaying.
 
 It uses a shell script like nowplaying_build.sh to build and run a sample application called debug1, which uses boilerplate code from an application called sample and the NowPlaying plugin on the blackberry 10 platform.
+
     #!/bin/bash
     rm -rf debug1
     cordova create debug1
